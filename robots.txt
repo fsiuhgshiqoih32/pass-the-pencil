@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /play/r/
+
+Sitemap: https://fsiuhgshiqoih32.github.io/pass-the-pencil/sitemap-index.xml
